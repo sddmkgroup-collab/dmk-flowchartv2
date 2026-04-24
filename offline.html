@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline — MBC Manual</title>
+<style>
+  :root { --blue:#0062ff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    font-family:'Segoe UI',system-ui,sans-serif;
+    background:#f4f6fb; color:#1a2340;
+    min-height:100vh; display:flex;
+    align-items:center; justify-content:center;
+    padding:20px;
+  }
+  .card {
+    background:#fff; border-radius:16px;
+    padding:40px 32px; max-width:400px;
+    width:100%; text-align:center;
+    box-shadow:0 8px 32px rgba(0,60,200,.13);
+    border:1.5px solid rgba(30,60,140,.10);
+  }
+  .icon { font-size:56px; margin-bottom:16px; }
+  h1 { font-size:20px; font-weight:800; margin-bottom:8px; }
+  p { font-size:14px; color:#4a5578; line-height:1.6; margin-bottom:24px; }
+  a {
+    display:inline-block; padding:12px 28px;
+    background:var(--blue); color:#fff;
+    border-radius:8px; text-decoration:none;
+    font-weight:700; font-size:14px;
+    transition:opacity .15s;
+  }
+  a:hover { opacity:.88; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="icon">📡</div>
+  <h1>Tidak Ada Koneksi</h1>
+  <p>Anda sedang offline. Beberapa fitur memerlukan koneksi internet untuk memuat data dari Supabase.</p>
+  <a href="./index.html">↩ Kembali ke Manual</a>
+</div>
+</body>
+</html>
